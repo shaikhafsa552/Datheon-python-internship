@@ -1,80 +1,90 @@
-Hangman Game – Python Programming Internship
+ Datheon Python Programming Internship
 
-Project Overview
+Welcome to my GitHub repository! This repository contains the Python projects completed as part of my Python Programming Internship at Datheon.
 
-The Hangman Game is a beginner-friendly word-guessing game developed using Python.
+📌 Internship Projects
 
-The computer randomly selects a secret word, and the player tries to guess it one letter at a time before running out of attempts.
+1. Hangman Game
 
-Technologies Used
+Description:
 
-- Python 3
+A word-guessing game developed using Python. The player tries to guess a hidden word by entering letters within a limited number of attempts.
+
+Features:
+
+- Random word selection.
+- Letter guessing system.
+- Hint option.
+- Tracks correct and incorrect guesses.
+- Displays win or lose results.
+
+Technologies Used: Python
+
+---
+
+2. Automated File Organizer
+
+Description:
+
+A Python-based application that automatically organizes files into different folders based on their file extensions.
+
+Features:
+
+- Automatically sorts files into categories.
+- Supports images, documents, videos, audio and other file types.
+- Handles duplicate files.
+- Preview mode.
+- Undo functionality.
+- Maintains logs and operation history.
+
+Technologies Used: Python, OS Module, Shutil Module, JSON, Logging
+
+---
+
+3. Interactive Python Chatbot
+
+Description:
+
+An interactive chatbot developed using Python that communicates with users through text-based conversations. It processes user inputs and provides appropriate responses.
+
+Features:
+
+- Interactive text-based communication.
+- Responds to predefined questions.
+- Handles different user inputs.
+- Provides a simple conversational experience.
+- Includes an option to exit the conversation.
+
+Technologies Used: Python
+
+---
+
+🛠️ Tools & Technologies
+
+- Python
 - Python IDLE
-- Random module
+- Git
+- GitHub
 
-Features
+🎯 Learning Outcomes
 
-1. Random word selection
-2. Three difficulty levels: Easy, Medium and Hard
-3. Hint system
-4. Limited guessing attempts
-5. Input validation
-6. Score tracking
-7. Replay option
-8. Final score display
+- Improved Python programming skills.
+- Practiced logical thinking and problem-solving.
+- Learned Python modules and file handling.
+- Gained practical project development experience.
+- Learned Git and GitHub for version control.
 
-How to Run the Project
+About This Repository
 
-1. Install Python 3.
-2. Download or clone this repository.
-3. Open the project folder.
-4. Open "hangman_final.py" using Python IDLE.
-5. Press F5 to run the game.
-6. Select a difficulty level and start guessing!
+Internship: Python Programming Internship
+Organization: Datheon
+Domain: Python Programming
 
-Alternatively, run the program using the terminal:
+This repository represents my learning journey, practical experience and projects developed during my internship.
 
-python hangman_final.py
+---
 
-Game Instructions
-
-- Choose a difficulty level.
-- Guess one letter at a time.
-- Type "hint" to receive a clue.
-- Only one hint is allowed per round.
-- Correct guesses reveal letters.
-- Incorrect guesses reduce your remaining attempts.
-- Win the game to earn points.
-- Choose whether to play another round.
-
-Scoring System
-
-Difficulty| Winning points
-Easy| 10
-Medium| 20
-Hard| 30
-
-Using a hint reduces the winning score by 5 points.
-
-Project Structure
-
-Datheon_Internship/
-│
-├── hangman_final.py
-└── README.md
-
-Learning Outcomes
-
-Through this project, I practised:
-
-- Python variables and data types
-- Lists, dictionaries and sets
-- Conditional statements
-- Loops
-- Functions
-- Random word selection
-- Input validation
-- Basic problem-solving
+⭐ Thank you for visiting my repository!
 
 Author
 
@@ -84,4 +94,4 @@ Python Programming Internship Project
 
 Project Status
 
-Completed – Basic console-based version.
+Completed 
